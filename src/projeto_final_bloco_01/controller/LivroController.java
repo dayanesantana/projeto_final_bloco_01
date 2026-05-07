@@ -47,6 +47,17 @@ public class LivroController implements LivroRepository{
 		}
 	}
 
+	@Override
+	public void procurar(int numero) {
+		var livro = buscarNaCollection(numero);
+		
+		if (livro != null) {
+			livro.visualizar();
+		} else {
+			System.out.printf("O livro id %d não foi encontrado!%n", numero);
+		}
+	}
+	
 	public int gerarId() {
 		return ++ numero;
 	}

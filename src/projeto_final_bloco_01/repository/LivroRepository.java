@@ -8,4 +8,5 @@ public interface LivroRepository {
 	public void cadastrar(Livro livro);
 	public void atualizar(Livro livro);
 	public void deletar(int numero);
+	public void procurar(int numero);
 }

@@ -15,7 +15,7 @@ public class Menu {
 
 	public static void main(String[] args) {
 		
-		teste();
+		//teste();
 		
 		int opcao;
 		
@@ -27,10 +27,11 @@ public class Menu {
 			System.out.println("                                                     ");
 			System.out.println("*****************************************************");
 			System.out.println("                                                     ");
-			System.out.println("            1 - Cadastrar produto                    ");
-			System.out.println("            2 - Listar produtos                      ");
-			System.out.println("            3 - Atualizar produto                    ");
-			System.out.println("            4 - Excluir produto                      ");
+			System.out.println("            1 - Cadastrar livro                      ");
+			System.out.println("            2 - Listar livros                        ");
+			System.out.println("            3 - Atualizar livro                      ");
+			System.out.println("            4 - Excluir livro                        ");
+			System.out.println("            5 - Procurar livro                       ");
 			System.out.println("            0 - Sair                                 ");
 			System.out.println("                                                     ");
 			System.out.println("*****************************************************");
@@ -73,6 +74,12 @@ public class Menu {
 				case 4:
 					System.out.println("Excluir um livro\n\n");
 					deletarLivro();
+					keyPress();
+					break;
+					
+				case 5:
+					System.out.println("Procurar um livro\n\n");
+					procurar();
 					keyPress();
 					break;
 				default:
@@ -214,6 +221,13 @@ public class Menu {
 		}
 	}
 	
+	public static void procurar() {
+		System.out.println("Digite o id do livro: ");
+		int numero = leia.nextInt();
+		leia.nextLine();
+		
+		livroController.procurar(numero);
+	}
 	public static void keyPress() {
 		System.out.println("\nPressione Enter para continuar...");
 		leia.nextLine();

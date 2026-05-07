@@ -120,7 +120,7 @@ public class Menu {
 		System.out.println("Digite o valor: ");
 		float preco = leia.nextFloat();
 		
-		switch (tipo) {
+		switch (tipo) { 
 		case 1 -> {
 			System.out.println("Digite o IBSN: ");
 			int ibsn = leia.nextInt();

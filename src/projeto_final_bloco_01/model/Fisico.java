@@ -2,18 +2,18 @@ package projeto_final_bloco_01.model;
 
 public class Fisico extends Livro{
 		
-	private String isbn;
+	private int isbn;
 
-	public Fisico(int id, String titulo, String autor, int tipo, float preco, String isbn) {
+	public Fisico(int id, String titulo, String autor, int tipo, float preco, int isbn) {
 		super(id, titulo, autor, tipo, preco);
 		this.isbn = isbn;
 	}
 
-	public String getIsbn() {
+	public int getIsbn() {
 		return isbn;
 	}
 
-	public void setIsbn(String isbn) {
+	public void setIsbn(int isbn) {
 		this.isbn = isbn;
 	}
 

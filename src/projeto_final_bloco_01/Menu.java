@@ -1,12 +1,23 @@
 package projeto_final_bloco_01;
 
 import java.util.Scanner;
+import projeto_final_bloco_01.model.Livro;
+import projeto_final_bloco_01.model.Fisico;
+import projeto_final_bloco_01.model.Ebook;
+
 
 public class Menu {
-	static Scanner leia = new Scanner(System.in);
+	private static final Scanner leia = new Scanner(System.in);
 
 
 	public static void main(String[] args) {
+		
+			
+		Fisico f1 = new Fisico(2, "Nunca Minta", "Freida", 1, 45.90f, "isbn");
+		f1.visualizar();
+		
+		Ebook e1 = new Ebook(3, "O Diário de Anne Frank", "Anne Frank", 2, 29.90f, "epub");
+		e1.visualizar();
 
 		int opcao;
 		
